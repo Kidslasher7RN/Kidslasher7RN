@@ -14,7 +14,7 @@ Currently sharpening my development skills
 ## 💻 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,ts,next,nodejs,supabase,c,postgresql" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,ts,next,nodejs,supabase,c,postgresql,mysql" />
 </p>
 
 ## 📊 GitHub Stats
